@@ -66,9 +66,11 @@ h2. Improvements (wish list item)
 
        startup speed is slow
 
-       could close more quickly
+       could close more quickly also
 
       search within files is slow
+
+       menus should open on drag
 
        new feature: pass it a directory and it opens it in the project panel.
 
@@ -128,7 +130,6 @@ h2. Improvements (wish list item)
         ctrl+w closes the current tab (current open file in editor)
         go to line needs a hot key
 
-
 h2. New extensions
 
 	<strike>project drawer (or refactor the history tab to have this option) "just like textmates"</strike>
@@ -169,3 +170,4 @@ h3. Short list: higher priority items
   ability to specify line endings [and it should choose a sensible default, per file, and use that when it saves]
   navigation back capability "go to previous editing location"
   esc should cancel out of [all] dialogs
+  menus should open on drag
