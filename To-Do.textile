@@ -58,6 +58,8 @@ h2. Improvements (wish list item)
 
         * doesn't remember your show/hide toolbar preferences from session to session.
        
+       ability to paste text in and it will be pasted in "with the right indentation" as the line above it.
+
 	ae-file-history :
 	      * search/ack within files of folder (right click?)
               * open dir as project right click
