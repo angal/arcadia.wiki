@@ -63,6 +63,8 @@ h2. Improvements (wish list item)
 
        startup speed is slow
 
+       could close more quickly
+
       search within files is slow
 
        new feature: pass it a directory and it opens it in the project panel.
