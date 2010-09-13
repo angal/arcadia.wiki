@@ -90,13 +90,15 @@ h2. Improvements (wish list item)
 
       <strike> float over for editor tab titles [full path]</strike>
 
-      ack-in-files: fix bug, fix enters for each one, tabs, terminology, examples, default file path, it should highlight on clicking on, not just move there, needs to respond to the mouse wheel correctly, needs to highlight on click
+      ack-in-files: fix bug, fix enters for each one, tabs, terminology, examples, default file path, it should highlight on clicking on, not just move there, needs to respond to the mouse wheel correctly, needs to highlight on click, better examples in the popout
+
+      find popup: make it bigger
 
       single click in the "output" pane for underlined files with line numbers (currently is double click)
 
        on F5 [run file] it pauses quite awhile--avoidable?
 
-	make "load last files" on statup optional
+	make "load last files" on startup optional
 	or put an option on "max number of last files at start up"
 
 	installer for windows (icons) and other platforms
