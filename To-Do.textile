@@ -26,6 +26,7 @@ h2. Improvements (wish list item)
               <strike> -- icon update</strike>
                <strike>-- use icon for the app's icon</strike>
                -- use the title bar better (name of file being edited displayed first)
+               -- the line number column is far too wide--looks like it could display up to 99999999 which is too big
  
         core: about 
                   -- show the platform, ruby version, everything else useful
