@@ -137,7 +137,7 @@ h2. Improvements (wish list item)
    
        DONE -- F5 (run file) should auto-save (all?) current file -- DONE
 
-       auto-save (all?) on lost focus (optionally?)
+       auto-save (all?) on lost focus (make it an option?)
 
         go to line should highlight the line or at least move the cursor to the line.
 
