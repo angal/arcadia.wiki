@@ -53,13 +53,17 @@ h2. New extensions
 
 	ruby refactoring
 
-        full support for textmate bundles.
+             full support for textmate bundles.
+
+           textmate's "command r" (fuzzy finder for files within the current project)
+ 
+          textmate's "command t" (fuzzy finder for methods within the current file)
 
 h2. Test
 
        Does arcadia work with ruby 1.9?
 
-h3. Bounties (from rogerdpack--add your own if you'd like to match.)
+h3. Bounties (from rogerdpack--add your own if you'd like to match or take one)
 
  startup speed: $20 (for windoze)
  search in files scrollwheel: $15
@@ -68,4 +72,6 @@ h3. Bounties (from rogerdpack--add your own if you'd like to match.)
  history tree auto expand: $10
  project drawer: $30
  textmate bundles: $200
+ command r: $30
+ command t: $20
  
