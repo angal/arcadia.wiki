@@ -30,7 +30,7 @@ h2. Improvements (wish list item)
        </strike>
        it doesn't remember the last file your were editing, with editing location, on startup
 
-       debug: move the screen on highlight so that you can tell where it breaks
+       debug: move the screen on highlight so that you can tell where it breakpoints when it does
 
         core: aesthetics:
               <strike>
