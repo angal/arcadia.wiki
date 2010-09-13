@@ -16,8 +16,6 @@ h2. Improvements (wish list item)
                    (need  an "add to log" button or "copy to clipboard" 
                       button or right click -> menu -> copy)
 
-        core : add x's per side tabs, too [like the history tab]
-
 	core : layout : it doesn't remember window size on exit
 
         core: open the menus more easily (bwidgets woe probably)
@@ -56,7 +54,9 @@ h2. Improvements (wish list item)
 
 	installer for windows and other platform
 
-       startup speed is slow.
+       startup speed is slow (?) 
+
+      can you pass it an argument for it to use as the startup directory?
 
       <strike>editor: "ctrl +o opens the filesystem dialog in the directory that that file you’re on is."</strike>
 	
