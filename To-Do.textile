@@ -164,7 +164,12 @@ h2. Improvements (wish list item)
 * should auto-expand "remember" the previous positions
 
         ctrl+w closes the current tab (current open file in editor)
+
         go to line needs a hot key
+
+       ability to "comment out large sections"
+
+       ability to "select" rectangular areas, and edit them
 
 h2. New extensions
 
