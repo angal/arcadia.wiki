@@ -8,36 +8,56 @@ h2. Improvements (wish list item)
 
 	core : i18n support
 
-	core : exception popup window doesn't have copy and paste (need  an "add to log" button)
+	core : exception popup window doesn't have copy and paste
+                   (need  an "add to log" button or "copy to clipboard" button or right click -> copy menu)
 
 	core : layout : it doesn't remember window size on exit
 
 	ae-editor :
 	-- showing syntax errors ('as you type' )
-	-- code prettifier(source reformat) 
+	-- code prettifier (source reformat) 
             (similar to http://www.arachnoid.com/ruby/rubyBeautifier.html )
-	-- auto completion of current word based on words within the current window also.
+	-- auto completion of current word based on words within the current window also
+            like textmate's hitting escape.  or from words in all currently open windows.
 
 	ae-file-history :
-	      -- search within files into folder
-	      -- tree "auto expand" if it only has one child 
+	      -- search within files into folder (right click?)
+	      -- tree "auto expand" if it only has one child
 
-	ae-search-in-files : add regex support for 'find in file' 
+	ae-search-in-files : 
+           --add regex support for 'find in file' 
+           --make it so that you don't have to click on one of the search 
+              entries to be able to use the mouse scrollwheel to scroll up and down.
 
-	tabs add an 'x' to close
+	tabs add an 'x' per tab $10
 
 	make "do you want to exit" optional
 
 	installer for windows and other platform
+
+       startup speed is slow.
 	
 h2. New extensions
 
-	project drawer
+	project drawer (or refactor the history tab to have this option) "just like textmates"
 
 	rad-shoes 
 
 	git/cvs 
 
-	preferences  editor for application and extensions properties
+	preferences  editor for application and/or extensions properties
 
 	ruby refactoring
+
+        full support for textmate bundles.
+
+h3. Bounties (from rogerdpack--add your own if you'd like to match.)
+
+ startup speed: $20 (for windoze)
+ search in files scrollwheel: $15
+ exit optional: $10
+ tab x's: $10
+ history tree auto expand: $10
+ project drawer: $30
+ textmate bundles: $200
+ 
