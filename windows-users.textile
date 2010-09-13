@@ -1,0 +1,11 @@
+To use this in windows, it is recommended to use the mswin one click installer
+http://rubyforge.org/frs/?group_id=167
+RC2 is the latest
+
+you might also have to install active tcl 8.4
+
+you'll also need a few extra gems:
+* win32-process 
+* ruby-wmi
+
+please post to the group if you have any problems
