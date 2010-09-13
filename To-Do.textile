@@ -49,6 +49,11 @@ h2. Improvements (wish list item)
          
         * add "select all" feature        
 
+	* highlight local variables of same name when your cursor is within one.
+	* local variable rename, all change (refactor name)
+
+
+
         * doesn't remember your show/hide toolbar preferences from session to session.
        
 	ae-file-history :
@@ -71,7 +76,8 @@ h2. Improvements (wish list item)
            -- doesn't actually move cursor to line
            -- needs a hot key (?)
 
-       float over for editor tab titles [full path]
+      <strike> float over for editor tab titles [full path]</strike>
+
 
       single click in the "output" pane for underlined files with line numbers (currently is double click)
 
