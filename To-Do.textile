@@ -83,7 +83,11 @@ h2. Improvements (wish list item)
 
       editor: doesn't respond to mouse wheel in the appropriate window--it should respond to mouse wheel based on the panel it is hovering over, not the one it is in.
 
-       back and forth buttons
+       back and forth buttons, navigation
+
+      does debugger work in windows?
+
+
 
 h2. New extensions
 
