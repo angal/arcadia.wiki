@@ -14,6 +14,10 @@ h2. Improvements (wish list item)
             like textmate's hitting escape.
        - added "ctrl +o" shortcut that opens the filesystem dialog 
          in the directory that file you’re on is.
+      
+       commons : 
+       - make "do you want to exit" optional
+
 
 h2. New extensions
 
