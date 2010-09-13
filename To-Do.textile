@@ -42,17 +42,18 @@ h2. Improvements (wish list item)
 	* showing syntax errors ('as you type' )
 	* code prettifier (source reformat) 
             (similar to http://www.arachnoid.com/ruby/rubyBeautifier.html ) see also http://github.com/rogerdpack/ruby_beautifier/tree/master
-	<strike>
-        * auto completion of current word based on words within the current window also
+	
+        * <strike>auto completion of current word based on words within the current window also
            like textmate's hitting escape.</strike>  or from words in all currently open windows.
-         </strike>
+         
 	* open files more quickly (somewhat slow currently)
+        * add "select all" feature        
 
 	ae-file-history :
 	      * search within files into folder (right click?)
              <strike>
 	      -- tree "auto expand" if it only has one child
-              -- <strike>describe better what "sync" means, somehow.
+         -- describe better what "sync" means, somehow.
              </strike>
 
 	ae-search-in-files : 
