@@ -78,7 +78,7 @@ h2. Improvements (wish list item)
 
       <strike> float over for editor tab titles [full path]</strike>
 
-      ack-in-files: fix bug, fix enters for each one, tabs, terminology, examples, default file path.
+      ack-in-files: fix bug, fix enters for each one, tabs, terminology, examples, default file path, it should highlight on clicking on, not just move there
 
       single click in the "output" pane for underlined files with line numbers (currently is double click)
 
@@ -137,7 +137,7 @@ h2. Improvements (wish list item)
 
         drop down list of current editor tabs
 
-        on F5 output something to know it has started the new process (currently just hangs there).
+        on F5 output something to know it has started the new process (currently just hangs there), maybe not hang, too.
    
         escape should cancel out of any dialog window
 
