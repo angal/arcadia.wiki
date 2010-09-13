@@ -13,3 +13,7 @@ h2. Improvements (wish list item)
             like textmate's hitting escape.
       --added "ctrl +o" shortcut that opens the filesystem dialog 
          in the directory that file you’re on is.
+
+h2. New extensions
+
+	project drawer 
