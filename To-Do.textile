@@ -1,3 +1,7 @@
+h2. Documentation
+
+	add comment to all "events" in lib/a-contracts.rb
+
 h2. Bug-fixing
 
 	if no editor tabs were opened disable editor button/menu
