@@ -2,8 +2,14 @@ h2. Improvements (wish list item)
 
 
 	ae-file-history :
-	       --  tree "auto expand" if it only has one child
+       --tree "auto expand" if it only has one child
 
 	ae-search-in-files : 
-           --make it so that you don't have to click on one of the search 
-              entries to be able to use the mouse scrollwheel to scroll up and down.
+        --make it so that you don't have to click on one of the search 
+           entries to be able to use the mouse scrollwheel to scroll up and down.
+
+	ae-editor :
+       --auto completion of current word based on words within the current window also
+            like textmate's hitting escape.
+      --added "ctrl +o" shortcut that opens the filesystem dialog 
+         in the directory that file you’re on is.
