@@ -69,6 +69,8 @@ h2. Improvements (wish list item)
 
        float over for editor tab titles [full path]
 
+      single click in the "output" pane for underlined files with line numbers (currently is double click)
+
       on F5 [run file] it pauses quite awhile--avoidable?
 
 	make "load last files" on statup optional
