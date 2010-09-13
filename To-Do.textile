@@ -20,13 +20,15 @@ h2. Improvements (wish list item)
 
 	core : layout : it doesn't remember window size on exit
 
+        core: open the menus more easily (bwidgets woe probably)
+
         core: aesthetics:
-               -- icon update
-               -- use icon for the app's icon
+              <strike> -- icon update</strike>
+               <strike>-- use icon for the app's icon</strike>
                -- use the title bar better (name of file being edited displayed first)
  
         core: about 
-                  -- show the platform, ruby version, everything useful, 
+                  -- show the platform, ruby version, everything else useful
                   -- add a close button
 
 	ae-editor :
@@ -46,8 +48,6 @@ h2. Improvements (wish list item)
            --<strike>make it so that you don't have to click on one of the search</strike> 
               <strike>entries to be able to use the mouse scrollwheel to scroll up and down.</strike>
 
-	tabs add an 'x' per tab
-
 	<strike>make "do you want to exit" optional</strike>
 
 	make "load last files" on statup optional
@@ -59,6 +59,8 @@ h2. Improvements (wish list item)
 
       <strike>editor: "ctrl +o opens the filesystem dialog in the directory that that file you’re on is."</strike>
 	
+      editor: ctrl+w closes the current tab (current open file in editor)
+
 h2. New extensions
 
 	<strike>project drawer (or refactor the history tab to have this option) "just like textmates"</strike>
