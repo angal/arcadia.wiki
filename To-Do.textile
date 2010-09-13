@@ -2,9 +2,12 @@ h2. Documentation
 
 	add comment to all "events" in lib/a-contracts.rb
 
+        tutorials for users (screencasts)
+  
+
 h2. Bug-fixing
 
-	if no editor tabs were opened disable editor button/menu
+	please add bugs as "issues"
 
 h2. Improvements (wish list item)
 
@@ -68,8 +71,6 @@ h2. Improvements (wish list item)
 
        list all available hot keys somewhere easily accessible
 
-       tutorials for users
-
        outline extension: would be more useful if it auto-expanded when it first opened for a file.
 
       project drawer: 
@@ -100,11 +101,13 @@ h2. New extensions
 
     search in files default -> more reasonable default directory
 
-   open files -> more reasonable default directory
+    open files -> more reasonable default directory
 
-  require 'filename' -> way to open said filename hotkey
+    require 'filename' -> way to open said filename hotkey
 
     an irb pane [generic irb]
+
+    "go to source" option (or does this exist already?)
 
 h2. Test
 
