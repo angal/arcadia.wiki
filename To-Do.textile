@@ -34,7 +34,8 @@ h2. Improvements (wish list item)
 
 	make "do you want to exit" optional
 
-	make "load last files" optional
+	make "load last files" on statup optional
+	or put an option on "max number of last files at start up"
 
 	installer for windows and other platform
 
