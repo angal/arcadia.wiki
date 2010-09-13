@@ -79,15 +79,17 @@ h2. New extensions
 
     search and replace in all files
 
+    search in files default -> more reasonable default directory
+
+   open files -> more reasonable default directory
+
 h2. Test
 
-       Does arcadia work with ruby 1.9?
+       Does arcadia work with ruby 1.9? can it display M17n?
 
 h3. Bounties (from rogerdpack--add your own if you'd like to match or take one)
 
  startup speed: $20 (for windoze)
- search in files scrollwheel: $15
- exit optional: $10
  tab x's: $10
  history tree auto expand: $10
  project drawer: $30
