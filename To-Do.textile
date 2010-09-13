@@ -9,7 +9,8 @@ h2. Improvements (wish list item)
 	core : i18n support
 
 	core : exception popup window doesn't have copy and paste
-                   (need  an "add to log" button or "copy to clipboard" button or right click -> copy menu)
+                   (need  an "add to log" button or "copy to clipboard" 
+                      button or right click -> menu -> copy)
 
 	core : layout : it doesn't remember window size on exit
 
