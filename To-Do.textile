@@ -212,6 +212,8 @@ h2. New extensions
 
        "hints for parameters" somehow
 
+       history: add "remove branch" option
+
 h2. Test
 
        Does arcadia work with ruby 1.9? can it display M17n?
