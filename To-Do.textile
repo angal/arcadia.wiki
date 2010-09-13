@@ -5,7 +5,7 @@ h2. Documentation
         tutorials for users (screencasts)
   
 
-h2. Bug-fixing
+h3. Bug-fixing
 
 	please add bugs as "issues"
 
@@ -78,6 +78,8 @@ h2. Improvements (wish list item)
           * could use 'right click search within'
 
       editor: doesn't respond to mouse wheel in the appropriate window--it should respond to mouse wheel based on the panel it is hovering over, not the one it is in.
+
+       back and forth buttons
 
 h2. New extensions
 
