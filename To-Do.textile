@@ -12,7 +12,18 @@ h2. Improvements (wish list item)
                    (need  an "add to log" button or "copy to clipboard" 
                       button or right click -> menu -> copy)
 
+        core : add x's per sid tabs, too [like the history tab]
+
 	core : layout : it doesn't remember window size on exit
+
+        core: aesthetics:
+               -- icon update
+               -- use icon for the app's icon
+               -- use the title bar better (name of file being edited displayed first)
+ 
+        core: about 
+                  -- show the platform, ruby version, everything useful, 
+                  -- add a close button
 
 	ae-editor :
 	-- showing syntax errors ('as you type' )
@@ -24,13 +35,14 @@ h2. Improvements (wish list item)
 	ae-file-history :
 	      -- search within files into folder (right click?)
 	      -- <strike>tree "auto expand" if it only has one child</strike>
+             -- describe better what "sync" means, somehow.
 
 	ae-search-in-files : 
            --add regex support for 'find in file' 
            --<strike>make it so that you don't have to click on one of the search</strike> 
               <strike>entries to be able to use the mouse scrollwheel to scroll up and down.</strike>
 
-	tabs add an 'x' per tab $10
+	tabs add an 'x' per tab
 
 	make "do you want to exit" optional
 
