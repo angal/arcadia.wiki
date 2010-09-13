@@ -36,6 +36,7 @@ h2. Improvements (wish list item)
           add hotkey for "debug current" "step next" etc.
           add an "eval this arbitrary statement within the current debug context" somehow
 
+       ack in files: remember a search directory versus an open/close file directory.  Just two, that's all.  Get and set appropriately.
 
         core: aesthetics:
               <strike>
