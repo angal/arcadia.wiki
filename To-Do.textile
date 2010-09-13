@@ -34,6 +34,8 @@ h2. Improvements (wish list item)
 
 	make "do you want to exit" optional
 
+	make "load last files" optional
+
 	installer for windows and other platform
 
        startup speed is slow.
@@ -51,6 +53,10 @@ h2. New extensions
 	ruby refactoring
 
         full support for textmate bundles.
+
+h2. Test
+
+       Does arcadia work with ruby 1.9?
 
 h3. Bounties (from rogerdpack--add your own if you'd like to match.)
 
