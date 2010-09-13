@@ -54,6 +54,8 @@ h2. Improvements (wish list item)
            -- doesn't actually move cursor to line
            -- needs a hot key (?)
 
+       float over for editor tab titles [full path]
+
 	make "load last files" on statup optional
 	or put an option on "max number of last files at start up"
 
