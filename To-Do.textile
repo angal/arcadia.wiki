@@ -61,7 +61,7 @@ h2. Improvements (wish list item)
 	
 h2. New extensions
 
-	project drawer (or refactor the history tab to have this option) "just like textmates"
+	<strike>project drawer (or refactor the history tab to have this option) "just like textmates"</strike>
 
 	rad-shoes 
 
