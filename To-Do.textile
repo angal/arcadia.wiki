@@ -35,7 +35,9 @@ h2. Improvements (wish list item)
             (similar to http://www.arachnoid.com/ruby/rubyBeautifier.html ) see also http://github.com/rogerdpack/ruby_beautifier/tree/master
 	-- <strike>auto completion of current word based on words within the current window also</strike>
             <strike>like textmate's hitting escape.</strike>  or from words in all currently open windows.
+	-- open files more quickly (somewhat slow currently)
 
+       -- it opens 
 	ae-file-history :
 	      -- search within files into folder (right click?)
 	      -- <strike>tree "auto expand" if it only has one child</strike>
