@@ -39,6 +39,8 @@ h2. Improvements (wish list item)
                -- show the platform, ruby version, everything else useful
                -- add a close button or close on first click on it
 
+        double click on "class=AckInFilesService" should select words, not whole line
+
 	ae-editor :
 	* show syntax errors ('as you type' )
 	
