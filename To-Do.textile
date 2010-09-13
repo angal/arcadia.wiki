@@ -1,0 +1,43 @@
+h2. Bug-fixing
+
+	if no editor tabs were opened disable editor button/menu
+
+h2. Improvements (wish list item)
+
+	core : extract from ae-rad a rad-lib for general purpose (review and improve the code)
+
+	core : i18n support
+
+	core : exception popup window doesn't have copy and paste (need  an "add to log" button)
+
+	core : layout : it doesn't remember window size on exit
+
+	ae-editor :
+	      -- showing syntax errors ('as you type' )
+	      -- code prettifier(source reformat) 
+                 (similar to http://www.arachnoid.com/ruby/rubyBeautifier.html )
+	      -- auto completion of current word based on words within the current window also.
+
+	ae-file-history :
+	      -- search within files into folder
+	      -- tree "auto expand" if it only has one child 
+
+	ae-search-in-files : add regex support for 'find in file' 
+
+	tabs with an 'x'
+
+	make "do you want to exit" optional
+
+	installer for windows and other platform
+	
+h2. New extensions
+
+	project drawer
+
+	rad-shoes 
+
+	git/cvs 
+
+	preferences  editor for application and extensions properties
+
+	ruby refactoring
