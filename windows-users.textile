@@ -9,3 +9,5 @@ you'll also need a few extra gems:
 * ruby-wmi
 
 please post to the group if you have any problems
+
+If you want to use the ack extension, install "ack.bat":http://betterlogic.com/roger/?p=632
