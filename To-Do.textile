@@ -12,12 +12,9 @@ h2. Improvements (wish list item)
 
 	core : i18n support
 
-	core : layout : 
-               it doesn't remember window size on exit
-               it doesn't remember layout from one run to the next *window placement)
-               it sometimes starts too big on windows (hidden under start bar--almost as if full screenified for some reason)
-
         core: open the menus more easily (bwidgets woe probably) (when you click on one and slide to the next, it should open the next, like normal menus do)
+
+        core : layout : it doesn't remember window size on exit,  it doesn't remember layout from one run to the next (panel placements),  it sometimes starts too big on windows (hidden under start bar--almost as if full screenified for some reason)
 
         core: aesthetics:
               <strike> -- icon update</strike>
