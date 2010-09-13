@@ -113,6 +113,8 @@ h2. Improvements (wish list item)
 
         go to line should highlight the line or at least move the cursor to the line.
 
+       make "line numbers" optional (i.e. you can turn them off)
+
 
         search in files default -> more reasonable default directory
 
