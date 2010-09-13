@@ -76,6 +76,8 @@ h2. Improvements (wish list item)
           </strike>
 	<strike>make "do you want to exit" optional</strike>
         make it faster so it doesn't slow down as badly when you  have a search with many many hits
+        make it use a tree-like structure for the output somehow...to cut down on baggage
+
 
         goto line: 
            -- doesn't actually move cursor to line
