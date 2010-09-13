@@ -1,13 +1,19 @@
-To use this in windows, it is recommended to use the mswin one click installer
+h2. Version of windows
+
+To use this in windows, it is recommended to use the mswin one click installer for 1.8.6
 http://rubyforge.org/frs/?group_id=167
-RC2 is the latest
+RC2 is the latest currently.
 
 you might also have to install active tcl 8.4
 
-you'll also need a few extra gems:
+If you want to use a mingw version, you'll want to "install tk":http://github.com/rogerdpack/ruby_windows_tk (works with 1.8.6).
+
+h2. Gems
+
+You'll also need a few extra gems:
 * win32-process 
 * ruby-wmi
 
-please post to the group if you have any problems
+If you want to use the ack extension, first install "ack.bat":http://betterlogic.com/roger/?p=632
 
-If you want to use the ack extension, install "ack.bat":http://betterlogic.com/roger/?p=632
+please post to the group if you have any problems
