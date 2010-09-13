@@ -13,10 +13,10 @@ h2. Improvements (wish list item)
 	core : layout : it doesn't remember window size on exit
 
 	ae-editor :
-	      -- showing syntax errors ('as you type' )
-	      -- code prettifier(source reformat) 
-                 (similar to http://www.arachnoid.com/ruby/rubyBeautifier.html )
-	      -- auto completion of current word based on words within the current window also.
+	-- showing syntax errors ('as you type' )
+	-- code prettifier(source reformat) 
+            (similar to http://www.arachnoid.com/ruby/rubyBeautifier.html )
+	-- auto completion of current word based on words within the current window also.
 
 	ae-file-history :
 	      -- search within files into folder
