@@ -165,8 +165,8 @@ h3. Short list: higher priority items
 *  go to line should highlight the line or at least move the cursor to the line.
 *  ctrl+z too many times => non error message
 *  add prettifier
-*  go to line needs hot key
-*  ctrl+w closes the current tab (current open file in editor)
+*  go to line needs hot key (ctrl + g ?)
+*  close the current tab (current open file in editor) needs hot key (ctrl + w ?)
 *  ability to specify line endings [and it should choose a sensible default, per file, and use that when it saves]
 *  navigation back capability "go to previous editing location"
 *  esc should cancel out of [all] dialogs
