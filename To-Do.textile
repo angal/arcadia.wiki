@@ -89,6 +89,8 @@ h2. Improvements (wish list item)
 
        back and forth buttons, navigation
 
+   
+       F5 (run file) should auto-save (all?) current file
 
 
 h2. New extensions
