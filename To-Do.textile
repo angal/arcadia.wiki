@@ -32,7 +32,7 @@ h2. Improvements (wish list item)
        debug: move the screen on highlight so that you can tell where it breakpoints when it does
           when you expand an empty hash, show something (that looks empty) instead of just nothing
           when running display something to let us know more (spinning icon or what not)
-          add a "stack trace" tab
+          DONE add a "stack trace" tab DONE
           add hotkey for "debug current" "step next" etc.
           add an "eval this arbitrary statement within the current debug context" somehow
 
@@ -91,11 +91,11 @@ h2. Improvements (wish list item)
 
         goto line: 
            -- doesn't actually move cursor to line
-           -- needs a hot key
+           DONE -- needs a hot key DONE
 
       <strike> float over for editor tab titles [full path]</strike>
 
-      ack-in-files: fix "non @" bug, fix enters for each one (hitting enter should search always), use a default file path, it should highlight on clicking on, as well as that it currently moves there, needs to respond to the mouse wheel correctly, needs to highlight on click, better examples in the popout
+      ack-in-files: fix "non @" bug, fix enters for each one (hitting enter should search always), use a default file path, it should highlight on clicking on, as well as that it currently moves there, needs to respond to the mouse wheel correctly, needs to highlight on click, better examples in the popout, it needs to double check that the directory you specify EXISTS.
 
       find popup: make it bigger
 
