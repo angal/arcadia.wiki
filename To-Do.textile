@@ -56,11 +56,9 @@ h2. Improvements (wish list item)
 	
         * <strike>auto completion of current word based on words within the current window also
            like textmate's hitting escape.</strike>  or from words in all currently open windows.
-         
-        * add "select all" feature        
 
 	* highlight local variables of same name when your cursor is within one.
-	* local variable rename, all change (refactor name)
+	* local variable rename, all change (refactor local variable name)
 
        F3 (repeat search) should work across files
 
@@ -70,7 +68,7 @@ h2. Improvements (wish list item)
 
        on "auto complete when you type a ." it needs to use rubyw on windows
 
-       if running a file with different extension, wants to be run it with different executable (rspec, java, etc.)
+       if running a file with different extension, wants to be run it with different executable (rspec, java, etc.) (user specifiable?)
 
 	ae-file-history :
 	      * search/ack within files of folder (right click?)
@@ -88,33 +86,33 @@ h2. Improvements (wish list item)
           </strike>
 	<strike>make "do you want to exit" optional</strike>
         make it faster so it doesn't slow down as badly when you  have a search with many many hits
-        make it use a tree-like structure for the output somehow...to cut down on baggage
+        make it use a tree-like structure for the output somehow...to cut down on visual output
 
 
         goto line: 
            -- doesn't actually move cursor to line
-           -- needs a hot key (?)
+           -- needs a hot key
 
       <strike> float over for editor tab titles [full path]</strike>
 
-      ack-in-files: fix bug, fix enters for each one, tabs, terminology, examples, default file path, it should highlight on clicking on, not just move there, needs to respond to the mouse wheel correctly, needs to highlight on click, better examples in the popout
+      ack-in-files: fix "non @" bug, fix enters for each one (hitting enter should search always), use a default file path, it should highlight on clicking on, as well as that it currently moves there, needs to respond to the mouse wheel correctly, needs to highlight on click, better examples in the popout
 
       find popup: make it bigger
 
-      single click in the "output" pane for underlined files with line numbers (currently is double click)
+      allow single click in the "output" pane for underlined files with line numbers (currently is double click)
 
-       on F5 [run file] it pauses quite awhile--avoidable?
+       DONE on F5 [run file] it pauses quite awhile--avoidable? DONE (done on windows, at least)
 
 	make "load last files" on startup optional
 	or put an option on "max number of last files at start up"
 
-	installer for windows (icons) and other platforms
+       windows: able to add it to the start menu
 
-       startup speed is somewhat slow
+       startup speed is slow
 
        could close more quickly also
 
-      <strike>search within files is slow</strike>
+      <strike>search within files is slow</strike> it's still slow, but ack in files is here and it's much faster
 
        new feature: pass it a directory and it opens it in the project panel.
 
@@ -131,17 +129,15 @@ h2. Improvements (wish list item)
 
       project drawer: 
           * could use new icons for folders [ugh]
-          * could use 'right click search/ack within'
+          * 'right click search/ack within with dir'
 
       editor: doesn't respond to mouse wheel in the appropriate window--it should respond to mouse wheel based on the panel it is hovering over, not the one it is in.
 
        back and forth buttons, navigation
    
-       F5 (run file) should auto-save (all?) current file
+       DONE -- F5 (run file) should auto-save (all?) current file -- DONE
 
-      auto-save (all?) option on lost focus
-
-       F5 output something on startup like "running file x"
+       auto-save (all?) on lost focus (optionally?)
 
         go to line should highlight the line or at least move the cursor to the line.
 
@@ -151,42 +147,41 @@ h2. Improvements (wish list item)
 
         open files -> more reasonable default directory
 
-        require 'filename' -> provide way to open said filename hotkey
+        require 'filename' -> provide way to open said filename hotkey or right click
 
-        "go to source of method under cursor" option (or does this exist already?)
+        "go to source of method under cursor" option / hotkey
 
         drop down list of all current editor tabs (so you can see all tabs more easily than clicking many times to scroll past them all)
 
-        escape should cancel out of any dialog window
+        escape should cancel out of any dialog window (all of them)
 
-       ability per file to specify line endings [and it should choose a sensible default, per file, and use that when it saves]
+       DONE -- ability per file to specify line endings [and it should choose a sensible default, per file, and use that when it saves] -- DONE
 
-       in windows: "open with arcadia" right click option
+       DONE -- in windows: "open with arcadia" right click option -- DONE
 
-        "select all" option (and hot-key-able default ctrl+a)
+       windows: associate .rb with arcadia
+
+        "select all" option (and hot-key ctrl+a)
 
        dir projects/file history/open file: it should re-open the project window when you open a file, if it's closed.
 
        F5: it should auto-show the output pane or bring you out of full screen
 
-       #   Â§require_dir_ref=../..
-       the require_dir_ref needs to accept ascii directive :) DONE
+       DONE #   Â§require_dir_ref=../..  the require_dir_ref needs to accept ascii directive :) DONE
 
        project pane:
-       * ignore .svn folders
-       * should auto-expand to "remember" the previous positions, on startup
-       * remember recently closed projects somehow "latest projects"
+       * ignore .svn folders (or user specifiable globs)
+       should auto-expand to "remember" the previous positions, on startup
 
-       it should remember last editing position/file and take you there on re-startup
-
+       remember last editing position/file and take you there on re-startup
 
         "file history":
                 * clear history button
                 * should auto-expand to "remember" the previous positions, on startup
 
-       ability to "comment out large sections"
+       ability to "comment out large sections" with a hot key (ctrl+/)
 
-       ability to "select" rectangular areas, and edit (around) them--see e text editor
+       ability to "select" rectangular areas, and edit (around) them--see e text editor/textmate
 
 </pre>
 h2. New extensions
@@ -210,15 +205,15 @@ h2. New extensions
 
         textmate's "command t" (fuzzy finder for methods within the current file)
 
-        search and replace "in all files"
+        search and replace "in all files in a dir" (perhaps?)
 
         an irb pane [generic irb]
 
-        somehow integrate method_desc during  a debug (i.e. auto-ri display for methods)
+        somehow integrate method_desc during  a debug (i.e. auto-ri display for methods on float)
 
         ruby on rails shortcuts " go to view" (goes to view with same name as current method, or view mentioned on current line).  Anything else that rored has that's nice...
 
-       "hints for parameters" somehow
+       "hints for parameters" somehow for methods
 
        history: add "remove branch" option
 
@@ -228,20 +223,16 @@ h2. Test
 <pre>
        Does arcadia work with ruby 1.9? can it display M17n?
 
-      <strike>Does the debugger work in windows?</strike>
+      <strike>Does the debugger work in windows?</strike>  does now
 
-       does arcadia work in os x with 1.8.x?
+       does arcadia work in os x? (1.8.x)
 
 </pre>
 h3. Short list: higher priority items
 
-*  ctrl+r [whatever fuzzy finder was]
+*  ctrl+r [fuzzy finder for files in history]
 *  able to remove project from project pane (bug)
 *  go to line should highlight the line or at least move the cursor to the line.
-*  ctrl+z too many times => non error message
 *  add prettifier
 *  go to line needs hot key (ctrl + g ?)
 *  close the current tab (current open file in editor) needs hot key (ctrl + w ?)
-*  ability to specify line endings [and it should choose a sensible default, per file, and use that when it saves] DONE
-*  navigation back capability "go to previous editing location" 
-*  esc should cancel out of [all] dialogs
