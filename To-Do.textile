@@ -6,8 +6,6 @@ h2. Bug-fixing
 
 	if no editor tabs were opened disable editor button/menu
 
-        it raises a rather startling message if users hit ctrl+z [undo] too often--recommend surpress warning.
-
 h2. Improvements (wish list item)
 
         core: save line endings either as they were originally or based on platform [make it an option?]
@@ -16,7 +14,7 @@ h2. Improvements (wish list item)
 
 	core : i18n support
 
-	core : exception popup window doesn't have copy and paste
+	core : exception popup window doesn't have copy and paste (?)
                    (need  an "add to log" button or "copy to clipboard" 
                       button or right click -> menu -> copy)
 
@@ -58,7 +56,7 @@ h2. Improvements (wish list item)
 
         goto line: 
            -- doesn't actually move cursor to line
-           -- needs a hot key
+           -- needs a hot key (?)
 
 	make "load last files" on statup optional
 	or put an option on "max number of last files at start up"
@@ -67,9 +65,9 @@ h2. Improvements (wish list item)
 
        startup speed is slow
 
-      search within files is very slow
+      search within files is slow
 
-       can you pass it an argument for it to use as the startup dir project?
+       new feature: pass it a directory and it opens it in the project pane.
 
       <strike>editor: "ctrl +o opens the filesystem dialog in the directory that that file you’re on is."</strike>
 	
@@ -86,6 +84,9 @@ h2. Improvements (wish list item)
       project drawer: 
           * could use new icons for folders [ugh]
           * could use 'right click search within'
+
+      --doesn't respond to mouse wheel in the appropriate window [the one it is hovering over] at least for project pane.
+
 h2. New extensions
 
 	<strike>project drawer (or refactor the history tab to have this option) "just like textmates"</strike>
