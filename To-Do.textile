@@ -6,8 +6,9 @@ h2. Bug-fixing
 
 	if no editor tabs were opened disable editor button/menu
 
-
 h2. Improvements (wish list item)
+
+        core: save line endings either as they were originally or based on platform [make it an option?]
 
 	core : extract from ae-rad a rad-lib for general purpose (review and improve the code)
 
@@ -60,15 +61,20 @@ h2. Improvements (wish list item)
 	make "load last files" on statup optional
 	or put an option on "max number of last files at start up"
 
-	installer for windows and other platform
+	installer for windows (icons) and other platforms
 
-       startup speed is slow (?) 
+       startup speed is slow
 
-      can you pass it an argument for it to use as the startup directory?
+       can you pass it an argument for it to use as the startup dir project?
 
       <strike>editor: "ctrl +o opens the filesystem dialog in the directory that that file you’re on is."</strike>
 	
       editor: ctrl+w closes the current tab (current open file in editor)
+
+       list all available hot keys somewhere accessible
+
+       tutorials for users
+
 
 h2. New extensions
 
