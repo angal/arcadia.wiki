@@ -52,6 +52,8 @@ h2. Improvements (wish list item)
 	installer for windows and other platform
 
        startup speed is slow.
+
+      editor: "ctrl +o opens the filesystem dialog in the directory that that file you’re on is."
 	
 h2. New extensions
 
