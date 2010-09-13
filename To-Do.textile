@@ -53,6 +53,10 @@ h2. Improvements (wish list item)
 
 	<strike>make "do you want to exit" optional</strike>
 
+        goto line: 
+           -- doesn't actually move cursor to line
+           -- needs a hot key
+
 	make "load last files" on statup optional
 	or put an option on "max number of last files at start up"
 
