@@ -47,9 +47,10 @@ h2. Improvements (wish list item)
         * <strike>auto completion of current word based on words within the current window also
            like textmate's hitting escape.</strike>  or from words in all currently open windows.
          
-	* open files more quickly (somewhat slow currently)
         * add "select all" feature        
 
+        * doesn't remember your show/hide toolbar preferences from session to session.
+       
 	ae-file-history :
 	      * search within files into folder (right click?)
              <strike>
