@@ -1,5 +1,3 @@
-Please hit the edit button to see list more easily!
-
 h2. Documentation
 
 	add comment to all "events" (messages) in lib/a-contracts.rb
@@ -9,12 +7,13 @@ h2. Documentation
        point new developers to the howto's
   
 
-h3. Bug-fixing
+h2. Bug-fixing
 
 	please add bugs as "issues"
 
 h2. Improvements (wish list item)
 
+<pre>
 	core : extract from ae-rad a rad-lib for general purpose (review and improve the code)
 
 	core : i18n support
@@ -171,28 +170,29 @@ h2. Improvements (wish list item)
        F5: it should auto-show the output pane or bring you out of full screen
 
        #   Â§require_dir_ref=../..
-       the require_dir_ref needs to accept ascii directive :)
+       the require_dir_ref needs to accept ascii directive :) DONE
 
-project pane:
-* ignore .svn folders
-* should auto-expand to "remember" the previous positions, on startup
-* remember recently closed projects somehow "latest projects"
+       project pane:
+       * ignore .svn folders
+       * should auto-expand to "remember" the previous positions, on startup
+       * remember recently closed projects somehow "latest projects"
 
        it should remember last editing position/file and take you there on re-startup
 
 
-        "file history"
-* clear history button
-* should auto-expand to "remember" the previous positions, on startup
+        "file history":
+                * clear history button
+                * should auto-expand to "remember" the previous positions, on startup
 
        ability to "comment out large sections"
 
        ability to "select" rectangular areas, and edit (around) them--see e text editor
 
+</pre>
 h2. New extensions
-
 	<strike>project drawer (or refactor the history tab to have this option) "just like textmates"</strike>
 
+<pre>
 	code prettifier (source reformat) 
             (similar to http://www.arachnoid.com/ruby/rubyBeautifier.html ) see also http://github.com/rogerdpack/ruby_beautifier/tree/master
 
@@ -222,14 +222,17 @@ h2. New extensions
 
        history: add "remove branch" option
 
+</pre>
 h2. Test
 
+<pre>
        Does arcadia work with ruby 1.9? can it display M17n?
 
       <strike>Does the debugger work in windows?</strike>
 
        does arcadia work in os x with 1.8.x?
 
+</pre>
 h3. Short list: higher priority items
 
 *  ctrl+r [whatever fuzzy finder was]
@@ -239,7 +242,6 @@ h3. Short list: higher priority items
 *  add prettifier
 *  go to line needs hot key (ctrl + g ?)
 *  close the current tab (current open file in editor) needs hot key (ctrl + w ?)
-*  ability to specify line endings [and it should choose a sensible default, per file, and use that when it saves]
-*  navigation back capability "go to previous editing location"
+*  ability to specify line endings [and it should choose a sensible default, per file, and use that when it saves] DONE
+*  navigation back capability "go to previous editing location" 
 *  esc should cancel out of [all] dialogs
-*  menus should open on drag
