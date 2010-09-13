@@ -6,6 +6,8 @@ h2. Bug-fixing
 
 	if no editor tabs were opened disable editor button/menu
 
+        it raises a rather startling message if users hit ctrl+z [undo] too often--recommend surpress warning.
+
 h2. Improvements (wish list item)
 
         core: save line endings either as they were originally or based on platform [make it an option?]
@@ -65,17 +67,25 @@ h2. Improvements (wish list item)
 
        startup speed is slow
 
+      search within files is very slow
+
        can you pass it an argument for it to use as the startup dir project?
 
       <strike>editor: "ctrl +o opens the filesystem dialog in the directory that that file you’re on is."</strike>
 	
-      editor: ctrl+w closes the current tab (current open file in editor)
+      editor: 
+          * ctrl+w closes the current tab (current open file in editor)
+          * could use highlighting for .erb files
 
        list all available hot keys somewhere accessible
 
        tutorials for users
 
+       outline extension: would be more useful if it auto-expanded when it first opened for a file.
 
+      project drawer: 
+          * could use new icons for folders [ugh]
+          * could use 'right click search within'
 h2. New extensions
 
 	<strike>project drawer (or refactor the history tab to have this option) "just like textmates"</strike>
@@ -101,6 +111,8 @@ h2. New extensions
    open files -> more reasonable default directory
 
   require 'filename' -> way to open said filename
+
+    an irb pane [generic irb]
 
 h2. Test
 
