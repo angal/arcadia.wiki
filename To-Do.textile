@@ -204,7 +204,7 @@ h2. Test
 
        Does arcadia work with ruby 1.9? can it display M17n?
 
-      Does the debugger work in windows?
+      <strike>Does the debugger work in windows?</strike>
 
        does arcadia work in os x with 1.8.x?
 
