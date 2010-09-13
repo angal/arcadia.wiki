@@ -53,7 +53,6 @@ h2. Improvements (wish list item)
 	* local variable rename, all change (refactor name)
 
 
-
         * doesn't remember your show/hide toolbar preferences from session to session.
        
 	ae-file-history :
@@ -78,7 +77,7 @@ h2. Improvements (wish list item)
 
       <strike> float over for editor tab titles [full path]</strike>
 
-      ack-in-files: fix bug, fix enters for each one, tabs, terminology, examples, default file path, it should highlight on clicking on, not just move there
+      ack-in-files: fix bug, fix enters for each one, tabs, terminology, examples, default file path, it should highlight on clicking on, not just move there, needs to respond to the mouse wheel correctly
 
       single click in the "output" pane for underlined files with line numbers (currently is double click)
 
