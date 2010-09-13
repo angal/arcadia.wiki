@@ -1,3 +1,5 @@
+Please hit the edit button to help us format this list better (and to see it more easily)!
+
 h2. Documentation
 
 	add comment to all "events" in lib/a-contracts.rb
@@ -30,16 +32,15 @@ h2. Improvements (wish list item)
                   -- add a close button or close on first click on it
 
 	ae-editor :
-	-- showing syntax errors ('as you type' )
-	-- code prettifier (source reformat) 
+	* showing syntax errors ('as you type' )
+	* code prettifier (source reformat) 
             (similar to http://www.arachnoid.com/ruby/rubyBeautifier.html ) see also http://github.com/rogerdpack/ruby_beautifier/tree/master
-	-- <strike>auto completion of current word based on words within the current window also</strike>
+	* <strike>auto completion of current word based on words within the current window also</strike>
             <strike>like textmate's hitting escape.</strike>  or from words in all currently open windows.
-	-- open files more quickly (somewhat slow currently)
+	* open files more quickly (somewhat slow currently)
 
-       -- it opens 
 	ae-file-history :
-	      -- search within files into folder (right click?)
+	      * search within files into folder (right click?)
 	      -- <strike>tree "auto expand" if it only has one child</strike>
               -- <strike>describe better what "sync" means, somehow.</strike>
 
@@ -77,9 +78,9 @@ h2. Improvements (wish list item)
           * ctrl+w closes the current tab (current open file in editor)
           * could use highlighting for .erb files
 
-       list all available hot keys somewhere easily accessible
+       list all available hot keys somewhere so that people can see them without guessing.
 
-       outline extension: would be more useful if it auto-expanded when it first opened for a file.
+       outline extension: would be more useful if it auto-expanded when it first opened for a new file.
 
       project drawer: 
           * could use new icons for folders [ugh]
@@ -88,9 +89,43 @@ h2. Improvements (wish list item)
       editor: doesn't respond to mouse wheel in the appropriate window--it should respond to mouse wheel based on the panel it is hovering over, not the one it is in.
 
        back and forth buttons, navigation
-
    
        F5 (run file) should auto-save (all?) current file
+
+       F5 should run in new thread and output something on startup like "running file x"
+       F5 when in full screen mode should bring you out of full screen mode [?]
+
+        go to line should highlight the line or at least move the cursor to the line.
+
+
+        search in files default -> more reasonable default directory
+
+        open files -> more reasonable default directory
+
+        require 'filename' -> provide way to open said filename hotkey
+
+        "go to source of method under cursor" option (or does this exist already?)
+
+        drop down list of current editor tabs
+
+        on F5 output something to know it has started a new process
+   
+        escape should cancel out of all dialog windows
+
+        ability to specify line endings [and it should choose a sensible default, per file, and use that when it saves]
+
+
+        "dir projects"
+* ignore .svn folders
+* search within" option
+* should auto-expand to "remember" the previous positions, on startup
+
+        "file history"
+* clear history button
+* should auto-expand "remember" the previous positions
+
+        ctrl+w closes the current tab (current open file in editor)
+        go to line needs a hot key
 
 
 h2. New extensions
@@ -111,46 +146,25 @@ h2. New extensions
 
         textmate's "command t" (fuzzy finder for methods within the current file)
 
-    search and replace in all files
+        search and replace "in all files"
 
-    search in files default -> more reasonable default directory
-
-    open files -> more reasonable default directory
-
-    require 'filename' -> way to open said filename hotkey
-
-    an irb pane [generic irb]
-
-    "go to source of method under cursor" option (or does this exist already?)
-
-     drop down list of current editor tabs
-
-    on F5 output something to know it has started
-   
-   "search string not found" -- escape should cancel out of it
-
-    "unhandled exception" -- escape should cancel out of it
-
-    "dir projects"
-       -- ignore .svn folders
-       -- "search within" option
-       -- should auto-expand "remember" the previous positions
-
-     "file history"
-       -- clear history button
-       -- should auto-expand "remember" the previous positions
+        an irb pane [generic irb]
 
 h2. Test
 
        Does arcadia work with ruby 1.9? can it display M17n?
 
-      does debugger work in windows?
+      Does the debugger work in windows?
 
+h3. Short list: higher priority items
 
-h3. Bounties (from rogerdpack--add your own if you'd like to match or take one)
-
- textmate bundles: $200
-
- command r: $30
-
- command t: $20
+  ctrl+r [whatever fuzzy finder was]
+  able to remove project from project pane
+  go to line should highlight the line or at least move the cursor to the line.
+  ctrl+z too many times => non error message
+  add prettifier
+  go to line needs hot key
+  ctrl+w closes the current tab (current open file in editor)
+  ability to specify line endings [and it should choose a sensible default, per file, and use that when it saves]
+  navigation back capability "go to previous editing location"
+  esc should cancel out of [all] dialogs
