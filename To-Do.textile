@@ -8,22 +8,16 @@ h2. Bug-fixing
 
 h2. Improvements (wish list item)
 
-        core: save line endings either as they were originally or based on platform [make it an option?]
-
 	core : extract from ae-rad a rad-lib for general purpose (review and improve the code)
 
 	core : i18n support
 
-	core : exception popup window doesn't have copy and paste (?)
-                   (need  an "add to log" button or "copy to clipboard" 
-                      button or right click -> menu -> copy)
-
 	core : layout : 
-               --it doesn't remember window size on exit
-               --it doesn't remember layout from one run to the next *window placement)
-               --it sometimes starts too big on windows (hidden under start bar--almost as if full screenified for some reason)
+               it doesn't remember window size on exit
+               it doesn't remember layout from one run to the next *window placement)
+               it sometimes starts too big on windows (hidden under start bar--almost as if full screenified for some reason)
 
-        core: open the menus more easily (bwidgets woe probably)
+        core: open the menus more easily (bwidgets woe probably) (when you click on one and slide to the next, it should open the next, like normal menus do)
 
         core: aesthetics:
               <strike> -- icon update</strike>
@@ -33,12 +27,12 @@ h2. Improvements (wish list item)
  
         core: about 
                   -- show the platform, ruby version, everything else useful
-                  -- add a close button
+                  -- add a close button or close on first click on it
 
 	ae-editor :
 	-- showing syntax errors ('as you type' )
 	-- code prettifier (source reformat) 
-            (similar to http://www.arachnoid.com/ruby/rubyBeautifier.html )
+            (similar to http://www.arachnoid.com/ruby/rubyBeautifier.html ) see also http://github.com/rogerdpack/ruby_beautifier/tree/master
 	-- <strike>auto completion of current word based on words within the current window also</strike>
             <strike>like textmate's hitting escape.</strike>  or from words in all currently open windows.
 
@@ -67,7 +61,7 @@ h2. Improvements (wish list item)
 
       search within files is slow
 
-       new feature: pass it a directory and it opens it in the project pane.
+       new feature: pass it a directory and it opens it in the project panel.
 
       <strike>editor: "ctrl +o opens the filesystem dialog in the directory that that file you’re on is."</strike>
 	
@@ -75,7 +69,7 @@ h2. Improvements (wish list item)
           * ctrl+w closes the current tab (current open file in editor)
           * could use highlighting for .erb files
 
-       list all available hot keys somewhere accessible
+       list all available hot keys somewhere easily accessible
 
        tutorials for users
 
@@ -85,7 +79,7 @@ h2. Improvements (wish list item)
           * could use new icons for folders [ugh]
           * could use 'right click search within'
 
-      --doesn't respond to mouse wheel in the appropriate window [the one it is hovering over] at least for project pane.
+      editor: doesn't respond to mouse wheel in the appropriate window--it should respond to mouse wheel based on the panel it is hovering over, not the one it is in.
 
 h2. New extensions
 
@@ -95,7 +89,7 @@ h2. New extensions
 
 	git/cvs 
 
-	preferences  editor for application and/or extensions properties
+	preferences editor for application and/or extensions properties
 
 	ruby refactoring
 
@@ -111,7 +105,7 @@ h2. New extensions
 
    open files -> more reasonable default directory
 
-  require 'filename' -> way to open said filename
+  require 'filename' -> way to open said filename hotkey
 
     an irb pane [generic irb]
 
@@ -122,10 +116,15 @@ h2. Test
 h3. Bounties (from rogerdpack--add your own if you'd like to match or take one)
 
  startup speed: $20 (for windoze)
+
  tab x's: $10
+
  history tree auto expand: $10
+
  project drawer: $30
+
  textmate bundles: $200
+
  command r: $30
+
  command t: $20
- 
