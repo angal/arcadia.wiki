@@ -56,6 +56,8 @@ h2. Improvements (wish list item)
 
        float over for editor tab titles [full path]
 
+      on F5 [run file] it pauses quite awhile--avoidable?
+
 	make "load last files" on statup optional
 	or put an option on "max number of last files at start up"
 
