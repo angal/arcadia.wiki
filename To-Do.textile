@@ -114,6 +114,7 @@ h2. Improvements (wish list item)
 
         ability to specify line endings [and it should choose a sensible default, per file, and use that when it saves]
 
+       in windows "open with arcadia" right click option
 
         "dir projects"
 * ignore .svn folders
