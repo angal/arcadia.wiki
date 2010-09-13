@@ -119,7 +119,6 @@ h2. Improvements (wish list item)
 
        make "line numbers" optional (i.e. you can turn them off)
 
-
         search in files default -> more reasonable default directory
 
         open files -> more reasonable default directory
@@ -130,7 +129,7 @@ h2. Improvements (wish list item)
 
         drop down list of current editor tabs
 
-        on F5 output something to know it has started a new process
+        on F5 output something to know it has started the new process (currently just hangs there).
    
         escape should cancel out of any dialog window
 
@@ -141,6 +140,13 @@ h2. Improvements (wish list item)
         "select all" option (and hot-key-able)
 
         "dir projects"
+
+       dir projects/file history/open file: it should re-open the project window when you open a file, if it's closed.
+
+       F5: it should auto-show the output pane.
+
+       File history: on right click on a dir add  "open dir as project" option.
+
 * ignore .svn folders
 * search within" option
 * should auto-expand to "remember" the previous positions, on startup
