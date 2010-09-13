@@ -148,6 +148,9 @@ h2. Improvements (wish list item)
 
        F5: it should auto-show the output pane or bring you out of full screen
 
+       #   Â§require_dir_ref=../..
+       the require_dir_ref needs to accept ascii directive :)
+
 project pane:
 * ignore .svn folders
 * should auto-expand to "remember" the previous positions, on startup
