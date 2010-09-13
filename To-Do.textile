@@ -39,7 +39,7 @@ h2. Improvements (wish list item)
 	ae-file-history :
 	      -- search within files into folder (right click?)
 	      -- <strike>tree "auto expand" if it only has one child</strike>
-             -- describe better what "sync" means, somehow.
+              -- <strike>describe better what "sync" means, somehow.</strike>
 
 	ae-search-in-files : 
            --add regex support for 'find in file' 
@@ -48,7 +48,7 @@ h2. Improvements (wish list item)
 
 	tabs add an 'x' per tab
 
-	make "do you want to exit" optional
+	<strike>make "do you want to exit" optional</strike>
 
 	make "load last files" on statup optional
 	or put an option on "max number of last files at start up"
