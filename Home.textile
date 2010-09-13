@@ -1,3 +1,5 @@
 Welcome to the arcadia wiki!
 
 [[To Do]]
+
+See http://arcadia.rubyforge.org/ for details 
