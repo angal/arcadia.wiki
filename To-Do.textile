@@ -22,7 +22,7 @@ h2. Improvements (wish list item)
         like normal menus do)
 
         core : layout :  
-           it doesn't remember window size on exit,  
+           it doesn't restore window size/position from previous run
        <strike>
        it doesn't remember layout from one run to the next (panel placements),  
        it sometimes starts too big on windows (hidden under start bar--almost as if full screenified for some reason)
