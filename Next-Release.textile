@@ -3,8 +3,8 @@ h2. Bug-fixing
 
 h2. Improvements (wish list item)
 
-	ae-file-history :
-	      -- tree "auto expand" if it only has one child
+ae-file-history :
+	  -- tree "auto expand" if it only has one child
 	
 h2. New extensions
 
