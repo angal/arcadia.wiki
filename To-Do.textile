@@ -196,6 +196,8 @@ h2. New extensions
 
         an irb pane [generic irb]
 
+       integrate method_desc during  a debug (i.e. auto-ri display for methods)
+
 h2. Test
 
        Does arcadia work with ruby 1.9? can it display M17n?
