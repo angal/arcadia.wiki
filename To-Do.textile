@@ -111,6 +111,9 @@ h2. New extensions
 
     "go to source" option (or does this exist already?)
 
+       drop down list of current editor tabs
+
+
 h2. Test
 
        Does arcadia work with ruby 1.9? can it display M17n?
