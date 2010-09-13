@@ -184,6 +184,8 @@ h2. Test
 
       Does the debugger work in windows?
 
+       does arcadia work in os x with 1.8.x?
+
 h3. Short list: higher priority items
 
 * ctrl+r [whatever fuzzy finder was]
