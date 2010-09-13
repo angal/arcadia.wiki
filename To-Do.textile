@@ -79,6 +79,7 @@ h2. Improvements (wish list item)
       editor: 
           * ctrl+w closes the current tab (current open file in editor)
           * could use highlighting for .erb files
+          * ctrl+n open new file (blank)
 
        list all available hot keys somewhere so that people can see them without guessing.
 
