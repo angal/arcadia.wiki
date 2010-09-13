@@ -1,8 +1,8 @@
-Please hit the edit button to help us format this list better (and to see it more easily)!
+Please hit the edit button to see list more easily!
 
 h2. Documentation
 
-	add comment to all "events" in lib/a-contracts.rb
+	add comment to all "events" (messages) in lib/a-contracts.rb
 
         tutorials for users (screencasts)
   
@@ -56,10 +56,11 @@ h2. Improvements (wish list item)
         * doesn't remember your show/hide toolbar preferences from session to session.
        
 	ae-file-history :
-	      * search within files into folder (right click?)
+	      * search/ack within files of folder (right click?)
+              * open dir as project right click
              <strike>
 	      -- tree "auto expand" if it only has one child
-         -- describe better what "sync" means, somehow.
+              -- describe better what "sync" means, somehow.
              </strike>
 
 	ae-search-in-files : 
@@ -81,20 +82,18 @@ h2. Improvements (wish list item)
 
       single click in the "output" pane for underlined files with line numbers (currently is double click)
 
-      on F5 [run file] it pauses quite awhile--avoidable?
+       on F5 [run file] it pauses quite awhile--avoidable?
 
 	make "load last files" on statup optional
 	or put an option on "max number of last files at start up"
 
 	installer for windows (icons) and other platforms
 
-       startup speed is slow
+       startup speed is somewhat slow
 
        could close more quickly also
 
-      search within files is slow
-
-       menus should open on drag
+      <strike>search within files is slow</strike>
 
        new feature: pass it a directory and it opens it in the project panel.
 
@@ -111,7 +110,7 @@ h2. Improvements (wish list item)
 
       project drawer: 
           * could use new icons for folders [ugh]
-          * could use 'right click search within'
+          * could use 'right click search/ack within'
 
       editor: doesn't respond to mouse wheel in the appropriate window--it should respond to mouse wheel based on the panel it is hovering over, not the one it is in.
 
@@ -119,14 +118,15 @@ h2. Improvements (wish list item)
    
        F5 (run file) should auto-save (all?) current file
 
-       F5 should run in new thread and output something on startup like "running file x"
-       F5 when in full screen mode should bring you out of full screen mode [?]
+      auto-save (all?) option on lost focus
+
+       F5 output something on startup like "running file x"
 
         go to line should highlight the line or at least move the cursor to the line.
 
        make "line numbers" optional (i.e. you can turn them off)
 
-        search in files default -> more reasonable default directory
+        search/ack in files default -> more reasonable default directory
 
         open files -> more reasonable default directory
 
@@ -134,42 +134,32 @@ h2. Improvements (wish list item)
 
         "go to source of method under cursor" option (or does this exist already?)
 
-        drop down list of current editor tabs
+        drop down list of all current editor tabs (so you can see all tabs more easily than clicking many times to scroll past them all)
 
-        on F5 output something to know it has started the new process (currently just hangs there), maybe not hang, too.
-   
         escape should cancel out of any dialog window
 
-       ability to specify line endings [and it should choose a sensible default, per file, and use that when it saves]
+       ability per file to specify line endings [and it should choose a sensible default, per file, and use that when it saves]
 
-       in windows "open with arcadia" right click option
+       in windows: "open with arcadia" right click option
 
-        "select all" option (and hot-key-able)
-
-        "dir projects"
+        "select all" option (and hot-key-able default ctrl+a)
 
        dir projects/file history/open file: it should re-open the project window when you open a file, if it's closed.
 
-       F5: it should auto-show the output pane.
+       F5: it should auto-show the output pane or bring you out of full screen
 
-       File history: on right click on a dir add  "open dir as project" option.
-
+project pane:
 * ignore .svn folders
-* search within" option
 * should auto-expand to "remember" the previous positions, on startup
-* remember recently closed projects somehow
+* remember recently closed projects somehow "latest projects"
 
         "file history"
 * clear history button
-* should auto-expand "remember" the previous positions
-
-        ctrl+w closes the current tab (current open file in editor)
-
-        go to line needs a hot key
+* should auto-expand to "remember" the previous positions, on startup
 
        ability to "comment out large sections"
 
-       ability to "select" rectangular areas, and edit them
+       ability to "select" rectangular areas, and edit (around) them--see e text editor
 
 h2. New extensions
 
@@ -196,7 +186,11 @@ h2. New extensions
 
         an irb pane [generic irb]
 
-       integrate method_desc during  a debug (i.e. auto-ri display for methods)
+        somehow integrate method_desc during  a debug (i.e. auto-ri display for methods)
+
+        ruby on rails shortcuts " go to view" (goes to view with same name as current method, or view mentioned on current line).  Anything else that rored has that's nice...
+
+       "hints for parameters" somehow
 
 h2. Test
 
@@ -208,8 +202,8 @@ h2. Test
 
 h3. Short list: higher priority items
 
-* ctrl+r [whatever fuzzy finder was]
-*  able to remove project from project pane
+*  ctrl+r [whatever fuzzy finder was]
+*  able to remove project from project pane (bug)
 *  go to line should highlight the line or at least move the cursor to the line.
 *  ctrl+z too many times => non error message
 *  add prettifier
