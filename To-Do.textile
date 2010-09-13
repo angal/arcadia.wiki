@@ -65,7 +65,7 @@ h2. Improvements (wish list item)
 
        F3 (repeat search) should work across files
 
-        * doesn't remember your show/hide toolbar preferences from session to session.
+        * doesn't remember your show/hide toolbar preferences from session to session. DONE
        
        ability to paste text in and it will be pasted in "with the right indentation" as the line above it.
 
