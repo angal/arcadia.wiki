@@ -1,0 +1,5 @@
+For now see
+
+"pages" under the "google group":http://groups.google.com/group/arcadia-ruby-ide
+
+Also some notes for developers:
