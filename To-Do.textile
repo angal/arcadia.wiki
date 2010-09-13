@@ -85,8 +85,6 @@ h2. Improvements (wish list item)
 
        back and forth buttons, navigation
 
-      does debugger work in windows?
-
 
 
 h2. New extensions
@@ -122,21 +120,28 @@ h2. New extensions
      drop down list of current editor tabs
 
     on F5 output something to know it has started
+   
+   "search string not found" -- escape should cancel out of it
 
+    "unhandled exception" -- escape should cancel out of it
+
+    "dir projects"
+       -- ignore .svn folders
+       -- "search within" option
+       -- should auto-expand "remember" the previous positions
+
+     "file history"
+       -- clear history button
+       -- should auto-expand "remember" the previous positions
 
 h2. Test
 
        Does arcadia work with ruby 1.9? can it display M17n?
 
+      does debugger work in windows?
+
+
 h3. Bounties (from rogerdpack--add your own if you'd like to match or take one)
-
- startup speed: $20 (for windoze)
-
- tab x's: $10
-
- history tree auto expand: $10
-
- project drawer: $30
 
  textmate bundles: $200
 
