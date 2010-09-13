@@ -21,8 +21,9 @@ h2. Improvements (wish list item)
         like normal menus do)
 
         core : layout :  
+           it doesn't remember window size on exit,  
        <strike>
-       it doesn't remember window size on exit,  it doesn't remember layout from one run to the next (panel placements),  
+       it doesn't remember layout from one run to the next (panel placements),  
        it sometimes starts too big on windows (hidden under start bar--almost as if full screenified for some reason)
        </strike>
 
@@ -39,9 +40,7 @@ h2. Improvements (wish list item)
                -- add a close button or close on first click on it
 
 	ae-editor :
-	* showing syntax errors ('as you type' )
-	* code prettifier (source reformat) 
-            (similar to http://www.arachnoid.com/ruby/rubyBeautifier.html ) see also http://github.com/rogerdpack/ruby_beautifier/tree/master
+	* show syntax errors ('as you type' )
 	
         * <strike>auto completion of current word based on words within the current window also
            like textmate's hitting escape.</strike>  or from words in all currently open windows.
@@ -128,11 +127,13 @@ h2. Improvements (wish list item)
 
         on F5 output something to know it has started a new process
    
-        escape should cancel out of all dialog windows
+        escape should cancel out of any dialog window
 
-        ability to specify line endings [and it should choose a sensible default, per file, and use that when it saves]
+       ability to specify line endings [and it should choose a sensible default, per file, and use that when it saves]
 
        in windows "open with arcadia" right click option
+
+        "select all" option (and hot-key-able)
 
         "dir projects"
 * ignore .svn folders
@@ -150,6 +151,9 @@ h2. Improvements (wish list item)
 h2. New extensions
 
 	<strike>project drawer (or refactor the history tab to have this option) "just like textmates"</strike>
+
+	code prettifier (source reformat) 
+            (similar to http://www.arachnoid.com/ruby/rubyBeautifier.html ) see also http://github.com/rogerdpack/ruby_beautifier/tree/master
 
 	rad-shoes 
 
