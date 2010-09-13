@@ -138,6 +138,7 @@ h2. Improvements (wish list item)
 * ignore .svn folders
 * search within" option
 * should auto-expand to "remember" the previous positions, on startup
+* remember recently closed projects somehow
 
         "file history"
 * clear history button
