@@ -51,6 +51,8 @@ h2. Improvements (wish list item)
 
         double click on "class=AckInFilesService" should select words, not whole line
 
+
+
 	ae-editor :
 	* show syntax errors ('as you type' )
 	
@@ -68,7 +70,9 @@ h2. Improvements (wish list item)
 
        on "auto complete when you type a ." it needs to use rubyw on windows
 
-       if running a file with different extension, wants to be run it with different executable (rspec, java, etc.) (user specifiable?)
+      auto complete should complete with any classname/method name from open tabs
+
+      when you type a single line "end"  or "}" it should take the indentation level down by one and re-format it correctly, for you.
 
 	ae-file-history :
 	      * search/ack within files of folder (right click?)
