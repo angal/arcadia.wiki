@@ -1,3 +1,6 @@
 core : layout :  
        it doesn't remember layout from one run to the next (panel placements),  
        it sometimes starts too big on windows (hidden under start bar--almost as if full screenified for some reason)
+
+
+      doesn't remember your show/hide toolbar preferences from session to session.
