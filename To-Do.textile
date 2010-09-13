@@ -77,6 +77,8 @@ h2. New extensions
  
           textmate's "command t" (fuzzy finder for methods within the current file)
 
+    search and replace in all files
+
 h2. Test
 
        Does arcadia work with ruby 1.9?
