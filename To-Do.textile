@@ -61,6 +61,8 @@ h2. Improvements (wish list item)
        
        ability to paste text in and it will be pasted in "with the right indentation" as the line above it.
 
+       on "auto complete when you type a ." it needs to use rubyw on windows
+
 	ae-file-history :
 	      * search/ack within files of folder (right click?)
               * open dir as project right click
