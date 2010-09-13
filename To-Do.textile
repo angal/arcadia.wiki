@@ -32,6 +32,11 @@ h2. Improvements (wish list item)
 
        debug: move the screen on highlight so that you can tell where it breakpoints when it does
           when you expand an empty hash, show something instead of nothing
+          when running display something to let us know (spinning icon or what not)
+          add a "stack trace" tab
+          when you expand a class [ex: an instance of StoreController] give a list of its members
+          add hotkey for "debug current" etc.
+
 
         core: aesthetics:
               <strike>
