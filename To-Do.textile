@@ -63,6 +63,8 @@ h2. Improvements (wish list item)
 
        on "auto complete when you type a ." it needs to use rubyw on windows
 
+       if running a file with different extension, wants to be run it with different executable (rspec, java, etc.)
+
 	ae-file-history :
 	      * search/ack within files of folder (right click?)
               * open dir as project right click
