@@ -12,7 +12,7 @@ h2. Improvements (wish list item)
                    (need  an "add to log" button or "copy to clipboard" 
                       button or right click -> menu -> copy)
 
-        core : add x's per sid tabs, too [like the history tab]
+        core : add x's per side tabs, too [like the history tab]
 
 	core : layout : it doesn't remember window size on exit
 
