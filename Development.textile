@@ -3,3 +3,7 @@ For now see
 "pages" under the "google group":http://groups.google.com/group/arcadia-ruby-ide
 
 Also some notes for developers:
+
+A list of all events can be found at  lib/a-contracts.rb
+
+http://github.com/angal/arcadia/blob/c3069755268cde6be764419325af96a2d7438c79/lib/a-contracts.rb
