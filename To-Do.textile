@@ -113,9 +113,11 @@ h2. New extensions
 
     an irb pane [generic irb]
 
-    "go to source" option (or does this exist already?)
+    "go to source of method under cursor" option (or does this exist already?)
 
-       drop down list of current editor tabs
+     drop down list of current editor tabs
+
+    on F5 output something to know it has started
 
 
 h2. Test
