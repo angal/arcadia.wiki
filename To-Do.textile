@@ -24,7 +24,7 @@ h2. Improvements (wish list item)
 
 	ae-search-in-files : add regex support for 'find in file' 
 
-	tabs with an 'x'
+	tabs add an 'x' to close
 
 	make "do you want to exit" optional
 
