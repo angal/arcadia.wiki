@@ -73,11 +73,11 @@ h2. New extensions
 
 	ruby refactoring
 
-             full support for textmate bundles.
+        full support for textmate bundles.
 
-           textmate's "command r" (fuzzy finder for files within the current project)
- 
-          textmate's "command t" (fuzzy finder for methods within the current file)
+        textmate's "command r" (fuzzy finder for files within the current project)
+
+        textmate's "command t" (fuzzy finder for methods within the current file)
 
     search and replace in all files
 
