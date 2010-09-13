@@ -5,6 +5,8 @@ h2. Documentation
 	add comment to all "events" (messages) in lib/a-contracts.rb
 
         tutorials for users (screencasts)
+
+       point new developers to the howto's
   
 
 h3. Bug-fixing
@@ -155,6 +157,9 @@ project pane:
 * ignore .svn folders
 * should auto-expand to "remember" the previous positions, on startup
 * remember recently closed projects somehow "latest projects"
+
+       it should remember last editing position/file and take you there on re-startup
+
 
         "file history"
 * clear history button
