@@ -1,4 +1,4 @@
-### Install
+Install
 ```gem install arcadia```
 
 [[Troubleshooting]]
