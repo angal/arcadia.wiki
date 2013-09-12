@@ -1,9 +1,10 @@
-Welcome to the arcadia wiki!
+### Install
+```gem install arcadia```
 
+[[Troubleshooting]]
 [[Development]]
 [[FAQ]]
 [[To Do]]
-[[Troubleshooting]]
 [[windows-users]]
 
 See http://arcadia.rubyforge.org/ for details 
