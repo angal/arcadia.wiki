@@ -1,5 +1,9 @@
 Welcome to the arcadia wiki!
 
+[[Development]]
+[[FAQ]]
 [[To Do]]
+[[Troubleshooting]]
+[[windows-users]]
 
 See http://arcadia.rubyforge.org/ for details 
