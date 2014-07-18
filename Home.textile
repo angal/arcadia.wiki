@@ -7,4 +7,4 @@ Install
 [[To Do]]
 [[windows-users]]
 
-See http://www.arcadia-ide.org/ for details 
+See http://www.arcadia-ide.org for details 
