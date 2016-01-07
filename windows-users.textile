@@ -13,6 +13,7 @@ h2. Gems
 You'll also need a few extra gems:
 * win32-process 
 * ruby-wmi
+* debugger
 
 If you want to use the ack extension, first install "ack.bat":http://betterlogic.com/roger/?p=632
 
